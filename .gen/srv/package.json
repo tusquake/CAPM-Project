@@ -1,0 +1,36 @@
+{
+  "name": "capm",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cap-js/sqlite": "^2.4.0",
+    "@sap/cds-dk": "^9"
+  },
+  "dependencies": {
+    "@cap-js/hana": "^2",
+    "@sap/cds": "^9"
+  },
+  "cds": {
+    "requires": {
+      "Northwind": {
+        "kind": "odata-v4",
+        "model": "srv/external/Northwind",
+        "credentials": {
+          "url": "https://services.odata.org/V4/Northwind/Northwind.svc/"
+        }
+      },
+      "db": "sql"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

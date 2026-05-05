@@ -1,0 +1,4 @@
+ID,title,description,stock,price,currency,supplier_ID
+f1a2b3c4-d5e6-4f7a-8b9c-0d1e2f3a4b5c,Precision Laptop,High-end developer laptop,50,1500.00,USD,95f3b7f5-1b4d-4c3a-9e2c-3f4a1b2c3d4e
+e2f3a4b5-c6d7-4e8f-9a0b-1c2d3e4f5a6b,Ergonomic Mouse,Wireless ergonomic mouse,200,45.00,USD,95f3b7f5-1b4d-4c3a-9e2c-3f4a1b2c3d4e
+d3e4f5a6-b7c8-4d9e-0f1a-2b3c4d5e6f7a,Mechanical Keyboard,RGB mechanical keyboard,150,120.00,USD,a2b3c4d5-e6f7-4a1b-9c2d-3e4f5a6b7c8d

@@ -1,0 +1,49 @@
+{
+  "meta": {
+    "creator": "Manual"
+  },
+  "$version": "2.0",
+  "definitions": {
+    "Northwind": {
+      "kind": "service",
+      "@cds.external": true
+    },
+    "Northwind.Products": {
+      "kind": "entity",
+      "@cds.external": true,
+      "elements": {
+        "ProductID": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "ProductName": {
+          "type": "cds.String"
+        },
+        "UnitsInStock": {
+          "type": "cds.Integer"
+        },
+        "UnitPrice": {
+          "type": "cds.Decimal",
+          "precision": 19,
+          "scale": 4
+        }
+      }
+    },
+    "Northwind.Suppliers": {
+      "kind": "entity",
+      "@cds.external": true,
+      "elements": {
+        "SupplierID": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "CompanyName": {
+          "type": "cds.String"
+        },
+        "ContactName": {
+          "type": "cds.String"
+        }
+      }
+    }
+  }
+}
